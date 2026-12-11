@@ -1,0 +1,27 @@
+{
+  "name": "agente-reclutamiento",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agente conversacional de reclutamiento con DeepSeek (tool calling), PostgreSQL y WhatsApp",
+  "type": "module",
+  "scripts": {
+    "db:init": "tsx src/db/init.ts",
+    "chat": "tsx src/chat-cli.ts",
+    "api": "tsx watch src/servidor.ts",
+    "web": "npm --prefix web run dev",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "openai": "^6.49.0",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
